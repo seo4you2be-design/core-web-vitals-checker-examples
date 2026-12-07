@@ -1,0 +1,9 @@
+{
+  "googleApiKey": "YOUR_GOOGLE_API_KEY",
+  "sitemapUrl": "https://example.com/sitemap.xml",
+  "maxUrls": 200,
+  "strategies": ["mobile", "desktop"],
+  "includeCruxHistory": false,
+  "monitorName": "example-com",
+  "regressionThresholdPct": 15
+}
