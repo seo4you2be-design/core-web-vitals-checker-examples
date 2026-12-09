@@ -26,7 +26,7 @@ These are examples for the **[Core Web Vitals Checker – Bulk Page Speed & SEO 
 Pay per page on Apify, with no subscription:
 
 - **SEO-only:** $1.50 per 1,000 pages
-- **Full Core Web Vitals:** $2 per 1,000 pages
+- **Full Core Web Vitals:** $1.50 per 1,000 pages
 - **25-week CrUX trend:** $2 per 1,000 pages, optional
 - **Link check (broken links, redirect chains):** $0.50 per 1,000 unique links, optional
 
