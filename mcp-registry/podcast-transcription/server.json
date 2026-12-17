@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.seo4you2be-design/podcast-transcription",
+  "title": "Podcast Transcription",
+  "description": "Transcribe podcast RSS feeds, Apple Podcasts and MP3/MP4 links to text, SRT/VTT and JSON.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/seo4you2be/podcast-audio-transcriber",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=seo4you2be/podcast-audio-transcriber",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: 'Bearer <your Apify API token>'. Clients with OAuth can sign in to Apify instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
