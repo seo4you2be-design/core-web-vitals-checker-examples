@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.seo4you2be-design/seo-audit",
+  "title": "Bulk SEO Audit & Core Web Vitals",
+  "description": "Bulk SEO audit of URLs or sitemaps: broken links, redirects, noindex, AI bots, Core Web Vitals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/seo4you2be/cwv-seo-monitor",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=seo4you2be/cwv-seo-monitor",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: 'Bearer <your Apify API token>'. Clients with OAuth can sign in to Apify instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
